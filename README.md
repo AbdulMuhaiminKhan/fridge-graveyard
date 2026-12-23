@@ -7,6 +7,8 @@
 A playful food-waste app for students and shared flats: track what's in your fridge, see what expires first,
 cook recipes that use it up, and share one fridge with your flatmates.
 
+**[Try the demo in your browser](https://abdulmuhaiminkhan.github.io/fridge-graveyard/)**
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
@@ -84,7 +86,8 @@ backend/auth.py        accounts, password hashing and login sessions
 backend/receipts.py    turns receipt text into food items (German/English food dictionary)
 backend/fridge.db      SQLite database, created automatically on first run (not committed)
 tests/                 pytest suite for the API and the receipt reader
-docs/                  research documents and screenshots
+docs/                  demo site, research documents and screenshots
+demo/                  builds the demo site from the real app
 ```
 
 - **Households:** every account belongs to a household, and the household owns the fridge, shopping list, goals and stats.
@@ -124,6 +127,16 @@ pytest
 ```
 
 The tests use a temporary database, so your own `fridge.db` is never touched.
+
+### 🌐 The demo site
+
+`docs/` holds the browser demo. It is the real app from `frontend/index.html` with `demo/backend.js` standing in for the
+Python server: your fridge is saved in your browser, there are no real accounts, and sharing a household is switched off.
+After changing the app, rebuild it with:
+
+```bash
+cd demo && npm install && npm run build
+```
 
 ---
 

@@ -1,0 +1,5 @@
+.demo-loading { padding: 2rem; font-family: 'Nunito Sans', sans-serif; color: var(--fg-ink); }
+.demo-foot { position: relative; max-width: 64rem; margin: -5rem auto 0; padding: 0 1.25rem 7rem; color: var(--fg-ink); font: 400 .9375rem/1.55 'Nunito Sans', sans-serif; }
+.demo-foot p { max-width: 68ch; margin: 0 0 .5rem; }
+.demo-foot a { text-decoration: underline; text-underline-offset: .15em; }
+.demo-foot a:focus-visible { outline: 3px solid var(--fg-ink); outline-offset: 3px; border-radius: 3px; }
